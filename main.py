@@ -8,8 +8,11 @@ Writes the line to /output/entry.txt (1-140 characters, UTF-8).
 Structure: deadpan understatement ("small refactor") -> absurd diff
 stat (214 files, +12,004/-12,003 lines) -> punchline (net +1 line, the
 whole refactor moved twelve thousand lines to gain exactly one) ->
-cheerful sign-off that admits nothing ("you're welcome"). Every word
-earns its place; cutting any of them weakens the line.
+cheerful sign-off that admits nothing ("you're welcome"). The stat is
+deliberate arithmetic, not random noise: 12,004 insertions minus 12,003
+deletions is exactly +1, so the joke's punchline is checkable in the
+numbers themselves. Every word earns its place; cutting any of them
+weakens the line.
 Length gate: the entry must be 1-140 characters; the program asserts
 this before writing, so a too-long line fails loudly instead of
 silently shipping an invalid entry.
